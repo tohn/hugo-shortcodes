@@ -11,4 +11,4 @@
 
   [1]: {{% wayback "https://example.org" %}}
 */ -}}
-https://web.archive.org/web/{{ $.Page.Params.PublishDate.Format "20060102150405" }}/{{ .Get 0 }}
+https://web.archive.org/web/{{ $.Page.PublishDate.Format "20060102150405" }}/{{ .Get 0 }}
